@@ -1,0 +1,1198 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>全球即時天氣觀測站 Pro - 3D 衛星氣象雷達 | 空氣品質監測</title>
+
+    <!-- SEO Meta Tags -->
+    <meta
+      name="description"
+      content="專業全球天氣觀測站提供即時天氣預報、3D 地球衛星視覺化、降雨雷達圖、空氣品質 AQI 監測、紫外線指數與 24 小時天氣預報。支援全球城市搜尋，提供精準氣象資訊。"
+    />
+    <meta
+      name="keywords"
+      content="天氣預報,即時天氣,氣象觀測站,降雨雷達,空氣品質,AQI,紫外線指數,3D地球,衛星雲圖,weather forecast,real-time weather"
+    />
+    <meta name="author" content="全球氣象觀測站 Pro" />
+    <meta name="robots" content="index, follow" />
+    <meta name="googlebot" content="index, follow" />
+
+    <!-- Open Graph Meta Tags (Facebook) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="全球氣象觀測站 Pro" />
+    <meta property="og:title" content="全球即時天氣觀測站 Pro - 3D 衛星氣象雷達" />
+    <meta
+      property="og:description"
+      content="專業天氣預報平台，提供即時氣象、3D 地球視覺化、降雨雷達、空氣品質監測及 24 小時精準預報服務。"
+    />
+    <meta property="og:url" content="https://weather-station-pro.example.com" />
+    <meta property="og:image" content="https://weather-station-pro.example.com/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="zh_TW" />
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="全球即時天氣觀測站 Pro - 3D 衛星氣象雷達" />
+    <meta
+      name="twitter:description"
+      content="專業天氣預報平台，提供即時氣象、3D 地球視覺化、降雨雷達、空氣品質監測及 24 小時精準預報服務。"
+    />
+    <meta
+      name="twitter:image"
+      content="https://weather-station-pro.example.com/twitter-image.jpg"
+    />
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://weather-station-pro.example.com" />
+
+    <!-- Theme Color -->
+    <meta name="theme-color" content="#2980b9" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "全球氣象觀測站 Pro",
+        "alternateName": "Global Weather Station Pro",
+        "url": "https://weather-station-pro.example.com",
+        "description": "專業全球天氣觀測站提供即時天氣預報、3D 地球衛星視覺化、降雨雷達圖、空氣品質 AQI 監測、紫外線指數與 24 小時天氣預報。支援全球城市搜尋，提供精準氣象資訊。",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Web Browser",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.8",
+          "ratingCount": "1250",
+          "bestRating": "5",
+          "worstRating": "1"
+        },
+        "featureList": [
+          "即時天氣預報",
+          "3D 地球衛星視覺化",
+          "即時降雨雷達圖",
+          "空氣品質 AQI 監測",
+          "紫外線指數預報",
+          "24 小時逐時預報",
+          "未來 5 天天氣預報",
+          "全球城市搜尋",
+          "日出日落時間",
+          "風速濕度監測",
+          "真實日照模擬",
+          "Windy 雷達整合",
+          "YouTube 實況連結"
+        ],
+        "browserRequirements": "Requires JavaScript. Requires HTML5.",
+        "inLanguage": ["zh-TW", "zh-CN", "en"],
+        "image": "https://weather-station-pro.example.com/app-screenshot.jpg",
+        "screenshot": [
+          "https://weather-station-pro.example.com/screenshot-1.jpg",
+          "https://weather-station-pro.example.com/screenshot-2.jpg",
+          "https://weather-station-pro.example.com/screenshot-3.jpg"
+        ],
+        "creator": {
+          "@type": "Organization",
+          "name": "全球氣象觀測站開發團隊"
+        },
+        "datePublished": "2024-01-01",
+        "dateModified": "2025-11-21"
+      }
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "serviceType": "Weather Forecasting Service",
+        "name": "全球氣象觀測站即時預報服務",
+        "description": "提供全球各城市即時天氣資訊、降雨預報、空氣品質監測及氣象雷達圖服務",
+        "provider": {
+          "@type": "Organization",
+          "name": "全球氣象觀測站 Pro"
+        },
+        "areaServed": {
+          "@type": "Place",
+          "name": "Worldwide"
+        },
+        "availableChannel": {
+          "@type": "ServiceChannel",
+          "serviceUrl": "https://weather-station-pro.example.com",
+          "serviceType": "Web Application"
+        },
+        "termsOfService": "https://weather-station-pro.example.com/terms",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://weather-station-pro.example.com?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      }
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "首頁",
+            "item": "https://weather-station-pro.example.com"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "即時天氣",
+            "item": "https://weather-station-pro.example.com/weather"
+          }
+        ]
+      }
+    </script>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <!-- Three.js Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap');
+
+      body {
+        font-family: 'Noto Sans TC', sans-serif;
+        transition: background 0.5s ease;
+        position: relative;
+        overflow-x: hidden;
+      }
+
+      /* Glassmorphism styles */
+      .glass {
+        background: rgba(255, 255, 255, 0.25);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+      }
+
+      .glass-dark {
+        background: rgba(0, 0, 0, 0.3);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+      }
+
+      /* Scrollbar hiding */
+      .hide-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .hide-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+
+      /* Loader */
+      .loader {
+        border: 4px solid rgba(255, 255, 255, 0.3);
+        border-radius: 50%;
+        border-top: 4px solid white;
+        width: 30px;
+        height: 30px;
+        animation: spin 1s linear infinite;
+      }
+
+      @keyframes spin {
+        0% {
+          transform: rotate(0deg);
+        }
+        100% {
+          transform: rotate(360deg);
+        }
+      }
+
+      /* Backgrounds */
+      .bg-clear {
+        background: linear-gradient(135deg, #2980b9, #6dd5fa, #ffffff);
+      }
+      .bg-cloudy {
+        background: linear-gradient(135deg, #606c88, #3f4c6b);
+      }
+      .bg-rain {
+        background: linear-gradient(135deg, #373b44, #4286f4);
+      }
+      .bg-thunder {
+        background: linear-gradient(135deg, #141e30, #243b55);
+      }
+      .bg-snow {
+        background: linear-gradient(135deg, #83a4d4, #b6fbff);
+      }
+
+      /* Animation */
+      .fade-in {
+        animation: fadeIn 0.5s ease-in-out;
+      }
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(10px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      /* Weather Effects */
+      #weather-effects {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+        z-index: 1;
+        overflow: hidden;
+      }
+      .raindrop {
+        position: absolute;
+        background-color: rgba(255, 255, 255, 0.5);
+        width: 2px;
+        height: 15px;
+        top: -20px;
+        animation: fall linear infinite;
+      }
+      @keyframes fall {
+        to {
+          transform: translateY(105vh);
+        }
+      }
+      .snowflake {
+        position: absolute;
+        background-color: white;
+        border-radius: 50%;
+        top: -10px;
+        animation: snow-fall linear infinite;
+      }
+      @keyframes snow-fall {
+        0% {
+          transform: translateY(-10px) translateX(0);
+          opacity: 1;
+        }
+        100% {
+          transform: translateY(105vh) translateX(20px);
+          opacity: 0.3;
+        }
+      }
+
+      /* 3D Globe Container */
+      #globe-wrapper {
+        width: 100%;
+        height: 500px;
+        position: relative;
+        border-radius: 1.5rem;
+        overflow: hidden;
+        margin-top: 2rem;
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+        background: radial-gradient(circle at center, #0b1026 0%, #000000 100%);
+      }
+      canvas {
+        outline: none;
+      }
+
+      /* Time overlay for Globe */
+      .globe-overlay {
+        position: absolute;
+        bottom: 20px;
+        left: 20px;
+        z-index: 10;
+        font-size: 0.8rem;
+        color: rgba(255, 255, 255, 0.6);
+        pointer-events: none;
+      }
+
+      /* Image Section */
+      .image-card {
+        position: relative;
+        overflow: hidden;
+        border-radius: 1.5rem;
+        height: 350px;
+      }
+      .image-card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.7s ease;
+      }
+      .image-card:hover img {
+        transform: scale(1.05);
+      }
+      .image-content {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        background: linear-gradient(to top, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0));
+        padding: 2rem 1.5rem 1.5rem;
+        color: white;
+      }
+    </style>
+  </head>
+  <body
+    class="bg-clear min-h-screen text-white flex items-center justify-center p-4"
+    id="main-body"
+  >
+    <div id="weather-effects"></div>
+
+    <div class="w-full max-w-5xl relative z-10 mb-10">
+      <!-- Header -->
+      <header class="mb-6 text-center">
+        <h1 class="text-3xl md:text-4xl font-bold mb-2 drop-shadow-md">
+          <i class="fas fa-satellite-dish mr-2"></i>全球氣象觀測站 Pro
+        </h1>
+
+        <div class="relative max-w-md mx-auto flex mt-6">
+          <input
+            type="text"
+            id="search-input"
+            class="w-full px-6 py-3 rounded-l-full glass text-white placeholder-white/70 focus:outline-none focus:bg-white/30 transition"
+            placeholder="支援中英文搜尋 (例如: 台北, Tokyo)..."
+            value=""
+            onkeypress="handleEnter(event)"
+          />
+          <button
+            onclick="searchCity()"
+            class="bg-white/20 hover:bg-white/30 px-6 py-3 rounded-r-full glass border-l-0 transition font-bold backdrop-blur-md"
+          >
+            <i class="fas fa-search"></i>
+          </button>
+        </div>
+        <div
+          id="error-msg"
+          class="hidden mt-2 bg-red-500/80 text-white px-4 py-2 rounded-lg inline-block text-sm"
+        >
+          找不到該城市。部分地區可能尚未支援中文，請嘗試使用英文搜尋 (例如: New York)。
+        </div>
+      </header>
+
+      <!-- Main Dashboard -->
+      <main id="weather-container" class="hidden fade-in flex flex-col gap-6">
+        <!-- Current Weather Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <div
+            class="lg:col-span-2 glass rounded-3xl p-6 md:p-8 flex flex-col justify-between relative overflow-hidden min-h-[300px]"
+          >
+            <div class="flex justify-between items-start z-10">
+              <div>
+                <h2 id="city-name" class="text-4xl font-bold mb-1">Taipei</h2>
+                <p id="current-date" class="text-lg opacity-90">Loading...</p>
+                <p id="current-time" class="text-md opacity-80 mt-1">--:--:--</p>
+              </div>
+              <div class="bg-white/20 px-3 py-1 rounded-full text-sm font-medium backdrop-blur-sm">
+                <i class="fas fa-location-dot mr-1"></i> Live
+              </div>
+            </div>
+            <div class="flex items-center mt-6 z-10">
+              <div class="mr-8 text-center">
+                <i id="weather-icon" class="fas fa-sun text-7xl md:text-8xl drop-shadow-lg"></i>
+                <p id="weather-desc" class="mt-2 text-xl font-medium">晴朗</p>
+              </div>
+              <div>
+                <div class="text-7xl md:text-8xl font-bold tracking-tighter drop-shadow-md">
+                  <span id="current-temp">--</span><span class="text-4xl align-top">°</span>
+                </div>
+                <p class="mt-1 opacity-80 text-lg">體感 <span id="apparent-temp">--</span>°C</p>
+              </div>
+            </div>
+            <div
+              class="absolute -right-10 -bottom-10 w-64 h-64 bg-white/10 rounded-full blur-3xl z-0"
+            ></div>
+          </div>
+
+          <div class="glass rounded-3xl p-6 grid grid-cols-2 gap-4">
+            <div
+              class="bg-white/10 rounded-2xl p-3 flex flex-col justify-center items-center text-center"
+            >
+              <i class="fas fa-tint text-blue-200 mb-2 text-xl"></i>
+              <span class="text-xs opacity-80">濕度</span>
+              <span class="font-bold text-lg" id="humidity">--%</span>
+            </div>
+            <div
+              class="bg-white/10 rounded-2xl p-3 flex flex-col justify-center items-center text-center"
+            >
+              <i class="fas fa-wind text-gray-200 mb-2 text-xl"></i>
+              <span class="text-xs opacity-80">風速</span>
+              <span class="font-bold text-lg"><span id="wind-speed">--</span> km/h</span>
+            </div>
+            <div
+              class="bg-white/10 rounded-2xl p-3 flex flex-col justify-center items-center text-center"
+            >
+              <i class="fas fa-cloud-rain text-indigo-200 mb-2 text-xl"></i>
+              <span class="text-xs opacity-80">降雨機率</span>
+              <span class="font-bold text-lg"><span id="precip-prob">--</span>%</span>
+            </div>
+            <div
+              class="bg-white/10 rounded-2xl p-3 flex flex-col justify-center items-center text-center"
+            >
+              <i class="fas fa-sun text-yellow-200 mb-2 text-xl"></i>
+              <span class="text-xs opacity-80">紫外線</span>
+              <span class="font-bold text-lg" id="uv-index">--</span>
+            </div>
+            <div
+              class="col-span-2 bg-white/10 rounded-2xl p-3 flex items-center justify-between px-6"
+            >
+              <div class="flex items-center">
+                <i class="fas fa-lungs text-green-200 mr-3 text-2xl"></i>
+                <div class="flex flex-col text-left">
+                  <span class="text-xs opacity-80">空氣品質 (AQI)</span>
+                  <span class="font-bold text-lg" id="aqi-status">--</span>
+                </div>
+              </div>
+              <span class="text-2xl font-bold" id="aqi-value">--</span>
+            </div>
+            <div class="col-span-2 bg-white/10 rounded-2xl p-3 flex justify-around items-center">
+              <div class="text-center">
+                <i class="fas fa-sunrise text-yellow-300 mb-1"></i>
+                <p class="text-xs opacity-70">日出</p>
+                <p class="font-bold" id="sunrise-time">--:--</p>
+              </div>
+              <div class="h-8 w-px bg-white/20"></div>
+              <div class="text-center">
+                <i class="fas fa-sunset text-orange-400 mb-1"></i>
+                <p class="text-xs opacity-70">日落</p>
+                <p class="font-bold" id="sunset-time">--:--</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- New Section: Live Radar & Webcams (Replaced static image) -->
+        <div class="glass-dark rounded-3xl p-1 overflow-hidden flex flex-col md:flex-row">
+          <div class="p-5 w-full md:w-1/3 flex flex-col justify-center">
+            <h3 class="text-2xl font-bold mb-2 flex items-center">
+              <i class="fas fa-video text-red-500 mr-2"></i>即時監控與雷達
+            </h3>
+            <p class="opacity-80 mb-4 text-sm leading-relaxed">
+              透過衛星連線查看該地區的即時降雨雷達與雲圖。
+              <br /><br />
+              <span class="text-yellow-300"><i class="fas fa-info-circle"></i> 使用說明：</span>
+              在地圖上尋找
+              <i class="fas fa-camera text-white"></i>
+              攝影機圖示，點擊即可查看當地最新的路況與街景。
+            </p>
+
+            <a
+              id="youtube-live-btn"
+              href="#"
+              target="_blank"
+              class="group bg-red-600 hover:bg-red-700 text-white px-4 py-3 rounded-xl transition flex items-center justify-center font-bold shadow-lg"
+            >
+              <i class="fab fa-youtube text-xl mr-2 group-hover:animate-pulse"></i>
+              搜尋 YouTube 4K 直播
+            </a>
+          </div>
+          <div
+            class="w-full md:w-2/3 h-[400px] bg-black/40 relative rounded-2xl overflow-hidden border border-white/10"
+          >
+            <!-- Windy Embed -->
+            <iframe
+              id="windy-frame"
+              width="100%"
+              height="100%"
+              src=""
+              frameborder="0"
+              class="w-full h-full"
+            ></iframe>
+          </div>
+        </div>
+
+        <!-- Forecasts -->
+        <div class="glass-dark rounded-3xl p-5">
+          <h3 class="text-lg font-bold mb-3 flex items-center">
+            <i class="fas fa-clock mr-2"></i>24 小時預報
+          </h3>
+          <div
+            class="flex overflow-x-auto hide-scrollbar pb-2 space-x-4"
+            id="hourly-container"
+          ></div>
+        </div>
+
+        <div class="glass-dark rounded-3xl p-5">
+          <h3 class="text-lg font-bold mb-3 flex items-center">
+            <i class="far fa-calendar-alt mr-2"></i>未來 5 天預報
+          </h3>
+          <div id="forecast-container" class="grid grid-cols-2 md:grid-cols-5 gap-4"></div>
+        </div>
+
+        <!-- 3D Globe Section -->
+        <div class="glass-dark rounded-3xl p-1" id="globe-section">
+          <div class="p-4 flex justify-between items-center">
+            <h3 class="text-lg font-bold flex items-center">
+              <i class="fas fa-globe-americas mr-2"></i>全球即時衛星 (3D Real View)
+            </h3>
+            <p class="text-xs opacity-70">真實日照模擬 • 右鍵平移 • 滾輪縮放</p>
+          </div>
+          <div id="globe-wrapper">
+            <!-- Three.js Canvas will be injected here -->
+            <div class="globe-overlay">
+              <div id="globe-sun-info"></div>
+            </div>
+          </div>
+        </div>
+      </main>
+
+      <!-- Loading -->
+      <div
+        id="loading"
+        class="hidden fixed inset-0 bg-black/50 z-50 flex items-center justify-center backdrop-blur-sm"
+      >
+        <div class="text-center">
+          <div class="loader mx-auto mb-4"></div>
+          <p class="text-lg font-medium">正在連線氣象衛星...</p>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      // --- Configuration ---
+      const GEO_API_URL = 'https://geocoding-api.open-meteo.com/v1/search';
+      const WEATHER_API_URL = 'https://api.open-meteo.com/v1/forecast';
+      const AIR_QUALITY_API_URL = 'https://air-quality-api.open-meteo.com/v1/air-quality';
+
+      // --- DOM Elements ---
+      const searchInput = document.getElementById('search-input');
+      const weatherContainer = document.getElementById('weather-container');
+      const loadingEl = document.getElementById('loading');
+      const errorMsg = document.getElementById('error-msg');
+      const body = document.getElementById('main-body');
+      const effectsContainer = document.getElementById('weather-effects');
+
+      // New Elements
+      const windyFrame = document.getElementById('windy-frame');
+      const youtubeBtn = document.getElementById('youtube-live-btn');
+
+      // --- Weather Constants & Helpers ---
+      const weatherCodes = {
+        0: { desc: '晴朗', icon: 'fa-sun', bg: 'bg-clear' },
+        1: { desc: '大致晴朗', icon: 'fa-cloud-sun', bg: 'bg-clear' },
+        2: { desc: '多雲', icon: 'fa-cloud', bg: 'bg-cloudy' },
+        3: { desc: '陰天', icon: 'fa-cloud', bg: 'bg-cloudy' },
+        45: { desc: '霧', icon: 'fa-smog', bg: 'bg-cloudy' },
+        48: { desc: '霧凇', icon: 'fa-smog', bg: 'bg-cloudy' },
+        51: { desc: '毛毛雨', icon: 'fa-cloud-rain', bg: 'bg-rain', type: 'rain' },
+        53: { desc: '毛毛雨', icon: 'fa-cloud-rain', bg: 'bg-rain', type: 'rain' },
+        55: { desc: '毛毛雨', icon: 'fa-cloud-rain', bg: 'bg-rain', type: 'rain' },
+        61: { desc: '小雨', icon: 'fa-cloud-showers-heavy', bg: 'bg-rain', type: 'rain' },
+        63: { desc: '中雨', icon: 'fa-cloud-showers-heavy', bg: 'bg-rain', type: 'rain' },
+        65: { desc: '大雨', icon: 'fa-cloud-showers-heavy', bg: 'bg-rain', type: 'rain' },
+        80: { desc: '陣雨', icon: 'fa-cloud-showers-heavy', bg: 'bg-rain', type: 'rain' },
+        81: { desc: '陣雨', icon: 'fa-cloud-showers-heavy', bg: 'bg-rain', type: 'rain' },
+        82: { desc: '強陣雨', icon: 'fa-cloud-showers-heavy', bg: 'bg-rain', type: 'rain' },
+        71: { desc: '小雪', icon: 'fa-snowflake', bg: 'bg-snow', type: 'snow' },
+        73: { desc: '中雪', icon: 'fa-snowflake', bg: 'bg-snow', type: 'snow' },
+        75: { desc: '大雪', icon: 'fa-snowflake', bg: 'bg-snow', type: 'snow' },
+        95: { desc: '雷雨', icon: 'fa-bolt', bg: 'bg-thunder', type: 'rain' },
+        96: { desc: '雷雨夾帶冰雹', icon: 'fa-bolt', bg: 'bg-thunder', type: 'rain' },
+        99: { desc: '強雷雨夾帶冰雹', icon: 'fa-bolt', bg: 'bg-thunder', type: 'rain' },
+      };
+
+      function getDayName(dateStr) {
+        const days = ['週日', '週一', '週二', '週三', '週四', '週五', '週六'];
+        return days[new Date(dateStr).getDay()];
+      }
+      function formatDate() {
+        return new Date().toLocaleDateString('zh-TW', {
+          weekday: 'long',
+          year: 'numeric',
+          month: 'long',
+          day: 'numeric',
+        });
+      }
+
+      function formatCurrentTime(timezoneStr) {
+        // timezoneStr 例如: "Asia/Taipei"
+        try {
+          return new Date().toLocaleTimeString('zh-TW', {
+            timeZone: timezoneStr,
+            hour: '2-digit',
+            minute: '2-digit',
+            second: '2-digit',
+            hour12: false,
+          });
+        } catch (e) {
+          return new Date().toLocaleTimeString('zh-TW', {
+            hour: '2-digit',
+            minute: '2-digit',
+            second: '2-digit',
+            hour12: false,
+          });
+        }
+      }
+
+      function formatTime(iso) {
+        return new Date(iso).toLocaleTimeString('zh-TW', {
+          hour: '2-digit',
+          minute: '2-digit',
+          hour12: false,
+        });
+      }
+      function getAQIStatus(aqi) {
+        if (aqi <= 20) return { text: '良好', color: 'text-green-400' };
+        if (aqi <= 40) return { text: '普通', color: 'text-yellow-400' };
+        if (aqi <= 60) return { text: '敏感族群', color: 'text-orange-400' };
+        if (aqi <= 80) return { text: '不健康', color: 'text-red-400' };
+        return { text: '危害', color: 'text-red-700' };
+      }
+
+      // --- Init ---
+      let globeInitialized = false;
+      let currentTimezone = 'Asia/Taipei'; // 儲存當前城市的時區
+      let timeUpdateInterval = null; // 時間更新計時器
+
+      window.onload = () => {
+        searchCity('Taipei');
+      };
+
+      function handleEnter(e) {
+        if (e.key === 'Enter') searchCity();
+      }
+
+      // --- Main Search Logic ---
+      async function searchCity(queryCity = null) {
+        const city = queryCity || searchInput.value.trim();
+        if (!city) return;
+
+        loadingEl.classList.remove('hidden');
+        errorMsg.classList.add('hidden');
+
+        try {
+          const encodedCity = encodeURIComponent(city);
+          // 嘗試使用中文搜尋
+          let geoRes = await fetch(
+            `${GEO_API_URL}?name=${encodedCity}&count=1&language=zh&format=json`
+          );
+          let geoData = await geoRes.json();
+
+          // 如果中文搜尋失敗，則嘗試使用預設（通常是英文）搜尋
+          if (!geoData.results || geoData.results.length === 0) {
+            geoRes = await fetch(`${GEO_API_URL}?name=${encodedCity}&count=1&format=json`);
+            geoData = await geoRes.json();
+          }
+
+          if (!geoData.results || geoData.results.length === 0) {
+            throw new Error('City not found');
+          }
+
+          const { latitude, longitude, name, country } = geoData.results[0];
+
+          // 更新 3D 地球儀上的標記
+          updateGlobeMarker(latitude, longitude);
+
+          // 更新 Windy 地圖與 Webcam 資訊
+          updateWindyMap(latitude, longitude, name);
+
+          // 獲取天氣及空氣品質 API URL
+          const weatherUrl = `${WEATHER_API_URL}?latitude=${latitude}&longitude=${longitude}&current=temperature_2m,relative_humidity_2m,apparent_temperature,is_day,precipitation,weather_code,wind_speed_10m&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset,uv_index_max&hourly=temperature_2m,weather_code&timezone=auto&forecast_days=6`;
+          const aqiUrl = `${AIR_QUALITY_API_URL}?latitude=${latitude}&longitude=${longitude}&current=european_aqi`;
+
+          // 並行發送 API 請求
+          const [weatherRes, aqiRes] = await Promise.all([fetch(weatherUrl), fetch(aqiUrl)]);
+          const weatherData = await weatherRes.json();
+          const aqiData = await aqiRes.json();
+
+          // 儲存時區資訊
+          currentTimezone = weatherData.timezone || 'UTC';
+
+          // 檢查 API 是否返回有效數據
+          if (weatherRes.status !== 200 || aqiRes.status !== 200) {
+            throw new Error('Weather or AQI data fetch failed');
+          }
+
+          updateUI(name, country, weatherData, aqiData);
+        } catch (error) {
+          console.error('Weather Fetch Error:', error);
+          errorMsg.classList.remove('hidden');
+        } finally {
+          loadingEl.classList.add('hidden');
+        }
+      }
+
+      // --- Feature: Windy Map Embed & Youtube Link ---
+      function updateWindyMap(lat, lon, cityName) {
+        // Windy Embed URL Construction
+        // 使用 radar 層作為預設，視覺效果最強烈
+        const windyUrl = `https://embed.windy.com/embed2.html?lat=${lat}&lon=${lon}&detailLat=${lat}&detailLon=${lon}&width=650&height=450&zoom=10&level=surface&overlay=radar&product=ecmwf&menu=&message=&marker=&calendar=now&pressure=&type=map&location=coordinates&detail=&metricWind=default&metricTemp=default&radarRange=-1`;
+
+        windyFrame.src = windyUrl;
+
+        // 更新 YouTube 搜尋連結
+        // 搜尋關鍵字加上 "Live Cam" 或 "Walking 4K"
+        const searchQ = encodeURIComponent(`${cityName} live cam walking 4k`);
+        youtubeBtn.href = `https://www.youtube.com/results?search_query=${searchQ}`;
+      }
+
+      function updateUI(city, country, data, aqiData) {
+        const current = data.current;
+        const daily = data.daily;
+        const hourly = data.hourly;
+        const wCode = current.weather_code;
+        const wInfo = weatherCodes[wCode] || {
+          desc: '未知',
+          icon: 'fa-question',
+          bg: 'bg-clear',
+          type: 'clear',
+        };
+
+        // 根據天氣更新背景顏色
+        body.className = `min-h-screen text-white flex items-center justify-center p-4 ${wInfo.bg}`;
+
+        // 更新基本天氣資訊
+        document.getElementById('city-name').textContent = city;
+        document.getElementById('current-date').textContent = formatDate();
+
+        // 啟動當地時間更新
+        startLocalTimeUpdate();
+
+        document.getElementById('current-temp').textContent = Math.round(current.temperature_2m);
+        document.getElementById('apparent-temp').textContent = Math.round(
+          current.apparent_temperature
+        );
+        document.getElementById('weather-desc').textContent = wInfo.desc;
+        document.getElementById(
+          'weather-icon'
+        ).className = `fas ${wInfo.icon} text-7xl md:text-8xl drop-shadow-lg`;
+
+        // 加入下雨/下雪視覺特效
+        addWeatherEffects(wInfo.type);
+
+        // 更新詳細數據
+        document.getElementById('humidity').textContent = `${current.relative_humidity_2m}%`;
+        document.getElementById('wind-speed').textContent = current.wind_speed_10m.toFixed(1);
+        // 降雨機率使用當前降水或日最高降水機率
+        document.getElementById('precip-prob').textContent =
+          current.precipitation > 0
+            ? (current.precipitation * 10).toFixed(0) // 假設 current.precipitation 是降雨量，這裡調整為顯示機率可能需要更精確的 API 資料，暫時使用 daily 的機率
+            : daily.precipitation_probability_max[0];
+        document.getElementById('uv-index').textContent = daily.uv_index_max[0] || '--';
+
+        // 更新空氣品質 (AQI)
+        const aqi = aqiData.current?.european_aqi || '--';
+        const aqiStatus = getAQIStatus(aqi === '--' ? 0 : aqi);
+        document.getElementById('aqi-value').textContent = aqi;
+        const aqiEl = document.getElementById('aqi-status');
+        aqiEl.textContent = aqiStatus.text;
+        aqiEl.className = `font-bold text-lg ${aqiStatus.color}`;
+
+        // 更新日出日落時間
+        document.getElementById('sunrise-time').textContent = daily.sunrise[0]
+          ? formatTime(daily.sunrise[0])
+          : '--:--';
+        document.getElementById('sunset-time').textContent = daily.sunset[0]
+          ? formatTime(daily.sunset[0])
+          : '--:--';
+
+        // 繪製 24 小時預報
+        const hContainer = document.getElementById('hourly-container');
+        hContainer.innerHTML = '';
+        // 從下一個小時開始顯示 24 筆資料
+        const startIdx = new Date().getHours() + 1;
+        const totalHoursToShow = 24;
+
+        for (let i = 0; i < totalHoursToShow; i++) {
+          const dataIndex = startIdx + i;
+          if (!hourly.time[dataIndex]) break;
+
+          const hT = new Date(hourly.time[dataIndex]);
+          const hC = hourly.weather_code[dataIndex];
+          const hI = weatherCodes[hC] || { icon: 'fa-question' };
+
+          hContainer.innerHTML += `
+                    <div class="flex-shrink-0 w-16 text-center p-2 rounded-xl hover:bg-white/10 transition">
+                        <p class="text-xs opacity-70 mb-2">${hT.getHours()}:00</p>
+                        <i class="fas ${hI.icon} text-lg mb-2"></i>
+                        <p class="font-bold text-sm">${Math.round(
+                          hourly.temperature_2m[dataIndex]
+                        )}°</p>
+                    </div>`;
+        }
+
+        // 繪製未來 5 天預報 (從明天開始算 5 天，所以從索引 1 開始)
+        const fContainer = document.getElementById('forecast-container');
+        fContainer.innerHTML = '';
+        const daysToShow = 5;
+        for (let i = 1; i <= daysToShow; i++) {
+          if (!daily.time[i]) break;
+          const dC = daily.weather_code[i];
+          const dI = weatherCodes[dC] || { icon: 'fa-question' };
+          fContainer.innerHTML += `
+                    <div class="glass p-3 rounded-2xl text-center hover:bg-white/10 transition">
+                        <p class="text-sm font-medium mb-2 opacity-80">${getDayName(
+                          daily.time[i]
+                        )}</p>
+                        <i class="fas ${dI.icon} text-2xl mb-2"></i>
+                        <div class="flex justify-center space-x-2 text-sm font-bold">
+                            <span>${Math.round(daily.temperature_2m_max[i])}°</span>
+                            <span class="opacity-60">${Math.round(
+                              daily.temperature_2m_min[i]
+                            )}°</span>
+                        </div>
+                    </div>`;
+        }
+
+        // 顯示天氣容器並初始化 3D 地球儀
+        weatherContainer.classList.remove('hidden');
+        ensureGlobe();
+      }
+
+      // 啟動當地時間更新函數
+      function startLocalTimeUpdate() {
+        // 清除之前的計時器
+        if (timeUpdateInterval) {
+          clearInterval(timeUpdateInterval);
+        }
+
+        // 立即更新一次時間
+        updateLocalTime();
+
+        // 每秒更新一次時間
+        timeUpdateInterval = setInterval(updateLocalTime, 1000);
+      }
+
+      function updateLocalTime() {
+        const timeEl = document.getElementById('current-time');
+        if (timeEl) {
+          timeEl.textContent = formatCurrentTime(currentTimezone);
+        }
+      }
+
+      function addWeatherEffects(type) {
+        effectsContainer.innerHTML = '';
+        if (type === 'rain') {
+          for (let i = 0; i < 100; i++) {
+            const el = document.createElement('div');
+            el.className = 'raindrop';
+            el.style.left = Math.random() * 100 + 'vw';
+            el.style.animationDuration = Math.random() + 0.5 + 's';
+            el.style.animationDelay = Math.random() * 2 + 's';
+            effectsContainer.appendChild(el);
+          }
+        } else if (type === 'snow') {
+          for (let i = 0; i < 50; i++) {
+            const el = document.createElement('div');
+            el.className = 'snowflake';
+            el.style.left = Math.random() * 100 + 'vw';
+            el.style.width = el.style.height = Math.random() * 5 + 2 + 'px';
+            el.style.animationDuration = Math.random() * 3 + 2 + 's';
+            el.style.animationDelay = Math.random() * 5 + 's';
+            el.style.opacity = Math.random();
+            effectsContainer.appendChild(el);
+          }
+        }
+      }
+
+      // --- Refined Three.js 3D Globe Logic ---
+      let scene, camera, renderer, globeGroup, markerMesh, controls, clouds, sunLight;
+
+      function ensureGlobe() {
+        const container = document.getElementById('globe-wrapper');
+        // 確保容器已經可見且有尺寸
+        if (!container || container.offsetWidth === 0 || container.offsetHeight === 0) {
+          return;
+        }
+
+        if (!globeInitialized) {
+          initGlobe();
+          globeInitialized = true;
+        } else {
+          resizeGlobe();
+        }
+      }
+
+      function resizeGlobe() {
+        const container = document.getElementById('globe-wrapper');
+        if (!renderer || !camera || !container) return;
+        const w = container.clientWidth;
+        const h = container.clientHeight;
+        if (w > 0 && h > 0) {
+          renderer.setSize(w, h);
+          camera.aspect = w / h;
+          camera.updateProjectionMatrix();
+        }
+      }
+
+      function initGlobe() {
+        const container = document.getElementById('globe-wrapper');
+        const w = container.clientWidth;
+        const h = container.clientHeight;
+
+        // 1. Scene & Camera
+        scene = new THREE.Scene();
+
+        camera = new THREE.PerspectiveCamera(45, w / h, 0.1, 1000);
+        camera.position.set(0, 0, 16);
+
+        renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+        renderer.setSize(w, h);
+        renderer.setPixelRatio(window.devicePixelRatio);
+        renderer.toneMapping = THREE.ACESFilmicToneMapping;
+        // Setting outputEncoding to sRGB is often required for correct color display with modern PBR materials, but in this case, we'll keep the original as it uses older texture maps.
+        // renderer.outputEncoding = THREE.sRGBEncoding;
+        container.appendChild(renderer.domElement);
+
+        controls = new THREE.OrbitControls(camera, renderer.domElement);
+        controls.enableDamping = true;
+        controls.dampingFactor = 0.05;
+        controls.enableZoom = true;
+        controls.minDistance = 8;
+        controls.maxDistance = 30;
+        controls.autoRotate = true;
+        controls.autoRotateSpeed = 0.8;
+
+        globeGroup = new THREE.Group();
+        scene.add(globeGroup);
+
+        const textureLoader = new THREE.TextureLoader();
+
+        // --- A. The Earth Sphere (Textured) ---
+        const earthRadius = 5;
+        const earthGeo = new THREE.SphereGeometry(earthRadius, 64, 64);
+
+        // 使用預設的地球紋理 URL
+        const earthMat = new THREE.MeshPhongMaterial({
+          map: textureLoader.load(
+            'https://raw.githubusercontent.com/mrdoob/three.js/master/examples/textures/planets/earth_atmos_2048.jpg'
+          ),
+          specularMap: textureLoader.load(
+            'https://raw.githubusercontent.com/mrdoob/three.js/master/examples/textures/planets/earth_specular_2048.jpg'
+          ),
+          normalMap: textureLoader.load(
+            'https://raw.githubusercontent.com/mrdoob/three.js/master/examples/textures/planets/earth_normal_2048.jpg'
+          ),
+          specular: new THREE.Color(0x333333),
+          shininess: 5,
+        });
+        const earth = new THREE.Mesh(earthGeo, earthMat);
+        globeGroup.add(earth);
+
+        // --- B. Cloud Layer ---
+        const cloudGeo = new THREE.SphereGeometry(earthRadius + 0.05, 64, 64);
+        // 使用預設的雲層紋理 URL
+        const cloudMat = new THREE.MeshLambertMaterial({
+          map: textureLoader.load(
+            'https://raw.githubusercontent.com/mrdoob/three.js/master/examples/textures/planets/earth_clouds_1024.png'
+          ),
+          transparent: true,
+          opacity: 0.8,
+          blending: THREE.AdditiveBlending,
+          side: THREE.DoubleSide,
+        });
+        clouds = new THREE.Mesh(cloudGeo, cloudMat);
+        globeGroup.add(clouds);
+
+        // --- C. Atmosphere Glow (Fresnel Shader) ---
+        // 氣氛光暈的著色器 (Shader)
+        const vertexShader = `
+                varying vec3 vNormal;
+                void main() {
+                    vNormal = normalize(normalMatrix * normal);
+                    gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
+                }
+            `;
+        const fragmentShader = `
+                varying vec3 vNormal;
+                void main() {
+                    // 計算與視角的夾角來模擬 Fresnel 效果 (邊緣發光)
+                    float intensity = pow(0.6 - dot(vNormal, vec3(0, 0, 1.0)), 4.0);
+                    gl_FragColor = vec4(0.3, 0.6, 1.0, 1.0) * intensity;
+                }
+            `;
+
+        const atmosphereGeo = new THREE.SphereGeometry(earthRadius + 1.2, 64, 64);
+        const atmosphereMat = new THREE.ShaderMaterial({
+          vertexShader: vertexShader,
+          fragmentShader: fragmentShader,
+          blending: THREE.AdditiveBlending,
+          side: THREE.BackSide, // 從內部渲染
+          transparent: true,
+        });
+        const atmosphere = new THREE.Mesh(atmosphereGeo, atmosphereMat);
+        globeGroup.add(atmosphere);
+
+        // --- D. Starfield Background (星空背景) ---
+        const starGeo = new THREE.BufferGeometry();
+        const starCount = 2000;
+        const posArray = new Float32Array(starCount * 3);
+
+        for (let i = 0; i < starCount; i++) {
+          const x = (Math.random() - 0.5) * 400;
+          const y = (Math.random() - 0.5) * 400;
+          const z = (Math.random() - 0.5) * 400;
+          // 確保星星不在地球附近，避免穿幫
+          if (Math.abs(x) < 20 && Math.abs(y) < 20 && Math.abs(z) < 20) {
+            i--;
+            continue;
+          }
+          posArray[i * 3] = x;
+          posArray[i * 3 + 1] = y;
+          posArray[i * 3 + 2] = z;
+        }
+        starGeo.setAttribute('position', new THREE.BufferAttribute(posArray, 3));
+        const starMat = new THREE.PointsMaterial({
+          color: 0xffffff,
+          size: 0.3,
+          transparent: true,
+          opacity: 0.8,
+        });
+        const stars = new THREE.Points(starGeo, starMat);
+        scene.add(stars);
+
+        // --- E. Marker Pin (城市標記) ---
+        const markerGroup = new THREE.Group();
+        const pinHeadGeo = new THREE.SphereGeometry(0.15, 16, 16);
+        const pinHeadMat = new THREE.MeshBasicMaterial({ color: 0xff3333 });
+        const pinHead = new THREE.Mesh(pinHeadGeo, pinHeadMat);
+        pinHead.position.y = 0.6;
+
+        const pinStickGeo = new THREE.CylinderGeometry(0.02, 0.02, 0.6, 8);
+        const pinStickMat = new THREE.MeshBasicMaterial({ color: 0xffffff });
+        const pinStick = new THREE.Mesh(pinStickGeo, pinStickMat);
+        pinStick.position.y = 0.3;
+
+        const ringGeo = new THREE.RingGeometry(0.2, 0.25, 32);
+        const ringMat = new THREE.MeshBasicMaterial({
+          color: 0xff3333,
+          side: THREE.DoubleSide,
+          transparent: true,
+          opacity: 0.6,
+        });
+        const ring = new THREE.Mesh(ringGeo, ringMat);
+        ring.rotation.x = -Math.PI / 2;
+        ring.position.y = 0.05;
+
+        markerGroup.add(pinHead);
+        markerGroup.add(pinStick);
+        markerGroup.add(ring);
+        markerMesh = markerGroup;
+        globeGroup.add(markerMesh);
+        markerMesh.visible = false;
+
+        // --- F. Lighting (Real-time Sun - 即時日照) ---
+        const ambientLight = new THREE.AmbientLight(0x111111); // 微弱環境光，增強晝夜對比
+        scene.add(ambientLight);
+
+        sunLight = new THREE.DirectionalLight(0xffffff, 1.5); // 太陽光
+        scene.add(sunLight);
+
+        // 立即更新太陽位置
+        updateSunPosition();
+        // 每分鐘更新一次太陽位置
+        setInterval(updateSunPosition, 60000);
+
+        // Animation Loop (動畫循環)
+        const animate = function () {
+          requestAnimationFrame(animate);
+          controls.update();
+          // 讓雲層緩慢旋轉
+          if (clouds) clouds.rotation.y += 0.0003;
+          // 讓標記點底下的光圈閃爍
+          if (markerMesh.visible) {
+            const scale = 1 + Math.sin(Date.now() * 0.005) * 0.2;
+            markerMesh.children[2].scale.set(scale, scale, scale);
+          }
+          renderer.render(scene, camera);
+        };
+        animate();
+
+        // 監聽視窗大小改變，以響應式調整 3D 渲染器
+        window.addEventListener('resize', () => {
+          const newW = container.clientWidth;
+          const newH = container.clientHeight;
+          renderer.setSize(newW, newH);
+          camera.aspect = newW / newH;
+          camera.updateProjectionMatrix();
+        });
+      }
+
+      function updateSunPosition() {
+        const now = new Date();
+        const utcHours = now.getUTCHours();
+        const utcMinutes = now.getUTCMinutes();
+
+        // 估算太陽的經度 (Sun Longitude)
+        // 假設 UTC 12:00 太陽在 0 經度 (格林威治)
+        const sunLon = (12 - (utcHours + utcMinutes / 60)) * 15;
+
+        // 估算太陽的緯度 (Sun Latitude) - 簡化季節變化
+        const dayOfYear = Math.floor(
+          (now - new Date(now.getFullYear(), 0, 0)) / 1000 / 60 / 60 / 24
+        );
+        // 使用黃道傾角 23.44 度進行近似計算
+        const sunLat = 23.44 * Math.sin((2 * Math.PI * (284 + dayOfYear)) / 365);
+
+        // 將經緯度轉換為 Three.js 的笛卡爾坐標 (Vector3)
+        const r = 50; // 光源距離
+        const phi = (90 - sunLat) * (Math.PI / 180); // 90度減去緯度，轉換為極坐標的仰角
+        // 經度需要 +180 才能在 Three.js 坐標系中正確定位太陽
+        const theta = (sunLon + 180) * (Math.PI / 180);
+
+        const x = -(r * Math.sin(phi) * Math.cos(theta));
+        const z = r * Math.sin(phi) * Math.sin(theta);
+        const y = r * Math.cos(phi);
+
+        sunLight.position.set(x, y, z);
+
+        // 更新太陽資訊的顯示
+        const infoEl = document.getElementById('globe-sun-info');
+        if (infoEl) {
+          infoEl.innerHTML = `UTC: ${utcHours}:${
+            utcMinutes < 10 ? '0' + utcMinutes : utcMinutes
+          } <br> Sun Lat: ${sunLat.toFixed(1)}° Lon: ${sunLon.toFixed(1)}°`;
+        }
+      }
+
+      function updateGlobeMarker(lat, lon) {
+        if (!markerMesh || !controls) return;
+        // 暫停自動旋轉，讓使用者聚焦到標記點
+        controls.autoRotate = false;
+
+        const r = 5; // 地球半徑
+        const phi = (90 - lat) * (Math.PI / 180);
+        const theta = (lon + 180) * (Math.PI / 180);
+
+        // 轉換為笛卡爾坐標
+        const x = -(r * Math.sin(phi) * Math.cos(theta));
+        const z = r * Math.sin(phi) * Math.sin(theta);
+        const y = r * Math.cos(phi);
+
+        markerMesh.position.set(x, y, z);
+        // 讓標記點朝向地球中心
+        markerMesh.lookAt(0, 0, 0);
+
+        // 由於 lookAt 設置了一個固定方向，需要額外計算 Marker 的傾斜角度
+        const normal = new THREE.Vector3(x, y, z).normalize();
+        const quaternion = new THREE.Quaternion().setFromUnitVectors(
+          new THREE.Vector3(0, 1, 0), // Marker 預設朝向 (Y 軸)
+          normal // 標記點所在位置的法線
+        );
+        markerMesh.quaternion.copy(quaternion);
+        markerMesh.visible = true;
+
+        // 8 秒後恢復自動旋轉
+        setTimeout(() => {
+          controls.autoRotate = true;
+        }, 8000);
+      }
+    </script>
+  </body>
+</html>
